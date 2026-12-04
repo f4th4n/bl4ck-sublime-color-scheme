@@ -1,0 +1,6 @@
+[
+  // Toggle the left sidebar (folders)
+  { "keys": ["ctrl+super+left"], "command": "toggle_side_bar" },
+  // Toggle the minimap (right side)
+  { "keys": ["ctrl+super+right"], "command": "toggle_minimap" }
+]

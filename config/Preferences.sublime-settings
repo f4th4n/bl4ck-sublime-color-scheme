@@ -1,0 +1,10 @@
+{
+  // Use this path if you put the whole repo folder in Packages/.
+  // If you only copy the .tmTheme into Packages/User/, use:
+  // "Packages/User/bl4ck-sublime-color-scheme.tmTheme"
+  "color_scheme": "Packages/bl4ck-sublime-color-scheme/themes/bl4ck-sublime-color-scheme.tmTheme",
+  "font_face": "JetBrainsMono Nerd Font",
+  "font_size": 11,
+  // Sublime has no line height setting. This font is about 19px tall at this size, so add 1px.
+  "line_padding_bottom": 1
+}
