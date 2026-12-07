@@ -21,7 +21,7 @@ A pure black color scheme for Sublime Text 4. Plain text is light gray (`#E6E6E6
 
 Errors use a solid red background, so they never look like keywords.
 
-![Screenshot 1](screenshots/1.png?raw=true "Screenshot 1") ![Screenshot 2](screenshots/2.png?raw=true "Screenshot 2")
+![Screenshot](screenshots/screenshot.png?raw=true "Screenshot")
 
 ## Files
 
