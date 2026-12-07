@@ -15,11 +15,11 @@
         <key>caret</key>
         <string>#F8F8F0</string>
         <key>foreground</key>
-        <string>#DDDDDD</string>
+        <string>#E6E6E6</string>
         <key>invisibles</key>
         <string>#3B3A32</string>
         <key>lineHighlight</key>
-        <string>#3D3D3D55</string>
+        <string>#1A1A1A</string>
         <key>selection</key>
         <string>#515151</string>
       </dict>
@@ -43,7 +43,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#fbe3bf</string>
+        <string>#B5E08C</string>
       </dict>
     </dict>
     <dict>
@@ -98,7 +98,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#ff5e5e</string>
+        <string>#F07178</string>
       </dict>
     </dict>
     <dict>
@@ -111,7 +111,7 @@
         <key>fontStyle</key>
         <string></string>
         <key>foreground</key>
-        <string>#ff5e5e</string>
+        <string>#F07178</string>
       </dict>
     </dict>
     <dict>
@@ -124,7 +124,7 @@
         <key>fontStyle</key>
         <string>italic</string>
         <key>foreground</key>
-        <string>#fbdfb5</string>
+        <string>#F07178</string>
       </dict>
     </dict>
     <dict>
@@ -137,7 +137,7 @@
         <key>fontStyle</key>
         <string>underline</string>
         <key>foreground</key>
-        <string>#8cdaff</string>
+        <string>#FFCB6B</string>
       </dict>
     </dict>
     <dict>
@@ -150,7 +150,7 @@
         <key>fontStyle</key>
         <string>italic underline</string>
         <key>foreground</key>
-        <string>#8cdaff</string>
+        <string>#FFCB6B</string>
       </dict>
     </dict>
     <dict>
@@ -189,7 +189,7 @@
         <key>fontStyle</key>
         <string></string>
         <key>foreground</key>
-        <string>#ff5e5e</string>
+        <string>#F07178</string>
       </dict>
     </dict>
     <dict>
@@ -215,7 +215,7 @@
         <key>fontStyle</key>
         <string></string>
         <key>foreground</key>
-        <string>#6699cc</string>
+        <string>#82AAFF</string>
       </dict>
     </dict>
     <dict>
@@ -239,7 +239,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#fbe3bf</string>
+        <string>#FFCB6B</string>
       </dict>
     </dict>
     <dict>
@@ -415,11 +415,11 @@
       <key>settings</key>
       <dict>
         <key>background</key>
-        <string>#000000</string>
+        <string>#C62828</string>
         <key>fontStyle</key>
         <string></string>
         <key>foreground</key>
-        <string>#F8F8F0</string>
+        <string>#FFFFFF</string>
       </dict>
     </dict>
     <dict>
@@ -430,9 +430,9 @@
       <key>settings</key>
       <dict>
         <key>background</key>
-        <string>#000000</string>
+        <string>#C62828</string>
         <key>foreground</key>
-        <string>#F8F8F0</string>
+        <string>#FFFFFF</string>
       </dict>
     </dict>
     <dict>
@@ -466,6 +466,28 @@
       <dict>
         <key>foreground</key>
         <string>#66a9ec</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Type &#x2f; module name</string>
+      <key>scope</key>
+      <string>entity.name.type, support.other.module</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#FFCB6B</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Operator</string>
+      <key>scope</key>
+      <string>keyword.operator</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#89DDFF</string>
       </dict>
     </dict>
   </array>

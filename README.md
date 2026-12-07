@@ -1,6 +1,25 @@
 # bl4ck-sublime-color-scheme
 
-A pure black color scheme for Sublime Text 4. Plain text is light gray (`#DDDDDD`) on a `#000000` background, comments are gray (`#858585`), and keywords, strings and numbers use warm colors.
+A pure black color scheme for Sublime Text 4. Plain text is light gray (`#E6E6E6`) on a `#000000` background, and comments are gray (`#858585`).
+
+## Colors
+
+| What                    | Color                  |
+| ----------------------- | ---------------------- |
+| Background              | `#000000`              |
+| Plain text              | `#E6E6E6`              |
+| Comments                | `#858585`              |
+| Strings                 | `#B5E08C`              |
+| Keywords, storage, tags | `#F07178`              |
+| Operators               | `#89DDFF`              |
+| Modules, classes, types | `#FFCB6B`              |
+| Function names          | `#8CDAFF`              |
+| Library functions       | `#82AAFF`              |
+| Numbers, constants      | `#FDB082`              |
+| Errors (invalid code)   | `#FFFFFF` on `#C62828` |
+| Current line highlight  | `#1A1A1A`              |
+
+Errors use a solid red background, so they never look like keywords.
 
 ![Screenshot 1](screenshots/1.png?raw=true "Screenshot 1") ![Screenshot 2](screenshots/2.png?raw=true "Screenshot 2")
 
@@ -46,13 +65,14 @@ These are the settings used in the screenshots. Open Preferences -> Settings and
   "color_scheme": "Packages/bl4ck-sublime-color-scheme/themes/bl4ck-sublime-color-scheme.tmTheme",
   "font_face": "JetBrainsMono Nerd Font",
   "font_size": 11,
-  "line_padding_bottom": 1
+  "line_padding_top": 2,
+  "line_padding_bottom": 2
 }
 ```
 
 - `color_scheme`: use this path for option 1. For option 2, use `Packages/User/bl4ck-sublime-color-scheme.tmTheme`.
 - `font_face`: needs [JetBrainsMono Nerd Font](https://www.nerdfonts.com/font-downloads) installed. Any monospace font works too.
-- `line_padding_bottom`: Sublime has no line height setting. This adds 1px under each line so the text is not too tight.
+- `line_padding_top` and `line_padding_bottom`: Sublime has no line height setting. These add 2px above and below each line so the text is not too tight.
 
 ## Keybindings
 

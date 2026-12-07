@@ -5,6 +5,7 @@
   "color_scheme": "Packages/bl4ck-sublime-color-scheme/themes/bl4ck-sublime-color-scheme.tmTheme",
   "font_face": "JetBrainsMono Nerd Font",
   "font_size": 11,
-  // Sublime has no line height setting. This font is about 19px tall at this size, so add 1px.
-  "line_padding_bottom": 1
+  // Sublime has no line height setting. Add 2px above and below each line so the text is not too tight.
+  "line_padding_top": 2,
+  "line_padding_bottom": 2
 }
