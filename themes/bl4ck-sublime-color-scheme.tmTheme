@@ -15,7 +15,7 @@
         <key>caret</key>
         <string>#F8F8F0</string>
         <key>foreground</key>
-        <string>#B8B8B8</string>
+        <string>#DDDDDD</string>
         <key>invisibles</key>
         <string>#3B3A32</string>
         <key>lineHighlight</key>
@@ -32,7 +32,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#6d6d6d</string>
+        <string>#858585</string>
       </dict>
     </dict>
     <dict>

@@ -1,6 +1,6 @@
 # bl4ck-sublime-color-scheme
 
-A pure black color scheme for Sublime Text 4. Plain text is soft gray (`#B8B8B8`) on a `#000000` background, comments are dim gray (`#6D6D6D`), and keywords, strings and numbers use warm colors.
+A pure black color scheme for Sublime Text 4. Plain text is light gray (`#DDDDDD`) on a `#000000` background, comments are gray (`#858585`), and keywords, strings and numbers use warm colors.
 
 ![Screenshot 1](screenshots/1.png?raw=true "Screenshot 1") ![Screenshot 2](screenshots/2.png?raw=true "Screenshot 2")
 
